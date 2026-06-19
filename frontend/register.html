@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+    <h2>Create Account 💜</h2>
+
+    <div class="input-group">
+        <input type="text" id="name" required>
+        <label>Full Name</label>
+    </div>
+
+    <div class="input-group">
+        <input type="email" id="email" required>
+        <label>Email</label>
+    </div>
+
+    <div class="input-group">
+        <input type="text" id="mobile" required>
+        <label>Mobile Number</label>
+    </div>
+
+    <div class="input-group">
+        <input type="password" id="password" required>
+        <label>Password</label>
+    </div>
+
+    <button class="btn-main" onclick="register()">Register</button>
+
+    <p>Already have account? <a href="login.html">Login</a></p>
+</div>
+
+<script>
+function register() {
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const mobile = document.getElementById("mobile").value;
+    const password = document.getElementById("password").value;
+
+    if (name === "" || email === "" || mobile === "" || password === "") {
+        alert("Please fill all fields");
+        return;
+    }
+
+    // store (demo only)
+    localStorage.setItem("userEmail", email);
+
+    alert("Registration successful!");
+
+    window.location.href = "login.html";
+}
+</script>
+
+</body>
+</html>

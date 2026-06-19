@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #000;
+}
+
+.card {
+    width: 340px;
+    padding: 30px;
+    border-radius: 15px;
+    background: #111;
+    box-shadow: 0 0 20px rgba(255, 0, 150, 0.2);
+    color: white;
+    text-align: center;
+}
+
+.input-group {
+    position: relative;
+    margin: 18px 0;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ff4da6;
+    border-radius: 10px;
+    outline: none;
+    background: #000;
+    color: white;
+}
+
+.input-group label {
+    position: absolute;
+    left: 12px;
+    top: 12px;
+    color: #aaa;
+    font-size: 14px;
+    transition: 0.3s;
+    pointer-events: none;
+}
+
+.input-group input:focus + label,
+.input-group input:valid + label {
+    top: -10px;
+    font-size: 12px;
+    color: #ffd700;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.btn-main {
+    background: linear-gradient(90deg, #ff4da6, #ffd700);
+    color: black;
+}
+
+.btn-main:hover {
+    transform: scale(1.05);
+}
+
+.btn-logout {
+    background: linear-gradient(90deg, #ff4da6, #ffd700);
+    color: black;
+}
+
+.btn-logout:hover {
+    transform: scale(1.05);
+}
+
+a {
+    color: #ff4da6;
+    text-decoration: none;
+}
