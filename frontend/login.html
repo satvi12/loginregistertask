@@ -25,18 +25,19 @@
 </div>
 
 <script>
-function login() {
+    function login() {
     const email = document.getElementById("email").value;
     const password = document.getElementById("password").value;
 
-    if (email === "" || password === "") {
-        alert("Please fill all fields");
-        return;
+    const savedEmail = localStorage.getItem("email");
+    const savedPassword = localStorage.getItem("password");
+
+    if (email === savedEmail && password === savedPassword) {
+        localStorage.setItem("userEmail", email);
+        window.location.href = "home.html";
+    } else {
+        alert("Invalid Email or Password");
     }
-
-    localStorage.setItem("userEmail", email);
-
-    window.location.href = "home.html";
 }
 </script>
 
